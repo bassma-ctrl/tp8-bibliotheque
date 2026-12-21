@@ -160,4 +160,4 @@ boutonAnnuler.addEventListener('click', reinitialiserFormulaire);
 
 afficherCatalogue().catch((erreur) => {
     afficherMessage(`Impossible de charger le catalogue. ${erreur.message}`, 'danger');
-});éè````````aàç6aa6a6A^^AÂÂaa
+})
